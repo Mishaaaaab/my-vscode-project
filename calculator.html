@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogiTrack - Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>LogiTrack</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Registration</a>
+        <a href="calculator.html">Cost Calculator</a>
+    </nav>
+</header>
+
+<section class="form-box">
+    <h2>Transportation Cost Calculator</h2>
+
+    <input type="text" placeholder="Departure city">
+    <input type="text" placeholder="Destination city">
+
+    <input type="number" id="distance" placeholder="Distance in km">
+    <input type="number" id="weight" placeholder="Cargo weight in kg">
+
+    <select id="transport">
+        <option value="0.8">Road Transport</option>
+       
+    </select>
+
+    <button onclick="calculatePrice()">Calculate Cost</button>
+
+    <h3 id="result"></h3>
+</section>
+
+<footer>
+    <p>© 2025 LogiTrack. Logistics demo project.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
